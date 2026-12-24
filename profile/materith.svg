@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Materith</title>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="52%">
+      <stop stop-color="#78392d"/><stop offset="1" stop-color="#30171d"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="0" fill="url(#glow)"/>
+  <g transform="translate(256 256) scale(2.2)" fill="none" stroke="#ffb483" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0-88L76-44V44L0 88L-76 44V-44ZM-76-44L0 0L76-44M0 0V88M-38-66L38-22V66M38-66L-38-22V66M-76 0L0 44L76 0"/>
+    <g fill="#ffebbc" stroke="none"><circle r="10"/><circle cy="-88" r="7"/><circle cx="-76" cy="44" r="7"/><circle cx="76" cy="44" r="7"/></g>
+  </g>
+</svg>
