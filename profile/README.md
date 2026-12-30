@@ -1,12 +1,14 @@
 ![Materith — The physical limits of computation.](https://raw.githubusercontent.com/materith/.github/main/profile/banner.svg)
 
-## Why can twice as many cores finish the same job only a little sooner?
+## Controlled measurements of physical computing limits
 
-Imagine a photo editor resizing a thousand images. The first few workers each cut the waiting time. By the eighth, the laptop gets warmer and the queue barely moves any faster.
+Empirical research into how CPU topology, memory traffic, accelerators, power, and thermal limits bound real workloads on existing hardware.
 
-At Materith, we study how processors, memory and power limits shape the work a machine can do.
+- **Memory** — Concurrency saturation, RSS bounds, and swap pressure under isolated multi-worker workloads.
+- **NPU** — Prediction-level attribution, output fidelity, latency, and energy on the Apple Neural Engine.
+- **GPU** — Controlled macOS Metal measurements covering submission overhead, memory access, queueing, and compute scaling.
 
-**Are the cores waiting for data, or is the chip slowing down as it heats up?** We can vary how much data each worker moves, then compare short bursts with sustained runs. Each explanation predicts a different pattern.
+Specifications only describe capability; every conclusion requires matched controls, explicit budgets, and reproducible measurements.
 
 ---
 
