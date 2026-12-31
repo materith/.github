@@ -4,9 +4,15 @@
 
 Empirical research into how CPU topology, memory traffic, accelerators, power, and thermal limits bound real workloads on existing hardware.
 
-- **Memory** — Concurrency saturation, RSS bounds, and swap pressure under isolated multi-worker workloads.
-- **NPU** — Prediction-level attribution, output fidelity, latency, and energy on the Apple Neural Engine.
-- **GPU** — Controlled macOS Metal measurements covering submission overhead, memory access, queueing, and compute scaling.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/materith/.github/main/profile/banners/memory.png"><img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/memory.png" width="56" height="56" alt=""><br><strong>memory</strong></a><br>Measure memory traffic and swap pressure as workloads grow.</td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/materith/.github/main/profile/banners/npu.png"><img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/npu.png" width="56" height="56" alt=""><br><strong>npu</strong></a><br>Check which predictions run on the Apple Neural Engine.</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><a href="https://raw.githubusercontent.com/materith/.github/main/profile/banners/gpu.png"><img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/gpu.png" width="56" height="56" alt=""><br><strong>gpu</strong></a><br>Measure how Metal workloads divide time between the CPU and GPU.</td>
+</tr>
+</table>
 
 Specifications only describe capability; every conclusion requires matched controls, explicit budgets, and reproducible measurements.
 
