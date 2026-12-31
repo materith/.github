@@ -1,4 +1,4 @@
-![Materith — The physical limits of computation.](https://raw.githubusercontent.com/materith/.github/main/profile/banner.svg)
+![materith — Find where the hardware slows the flow.](https://raw.githubusercontent.com/materith/.github/main/profile/banner.png)
 
 ## Controlled measurements of physical computing limits
 
