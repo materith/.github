@@ -30,4 +30,6 @@ Trace where predictions run and how the host shares work with the GPU.
 
 </details>
 
+---
+
 **Our projects** · [cr8ops](https://github.com/cr8ops) · [Apeiron Garden](https://github.com/apeiron-garden) · [Chrysopoet](https://github.com/chrysopoet) · [Materith](https://github.com/materith) · [Ordinith](https://github.com/ordinith)
