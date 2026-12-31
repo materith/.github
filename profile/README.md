@@ -9,17 +9,24 @@ Specifications only describe capability; every conclusion requires matched contr
 ---
 
 <details>
-<summary>Products</summary>
+<summary>Tool reference</summary>
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/materith/.github/main/profile/banners/memory.png"><img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/memory.png" width="56" height="56" alt=""><br><strong>memory</strong></a><br>Measure memory traffic and swap pressure as workloads grow.</td>
-<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/materith/.github/main/profile/banners/npu.png"><img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/npu.png" width="56" height="56" alt=""><br><strong>npu</strong></a><br>Check which predictions run on the Apple Neural Engine.</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><a href="https://raw.githubusercontent.com/materith/.github/main/profile/banners/gpu.png"><img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/gpu.png" width="56" height="56" alt=""><br><strong>gpu</strong></a><br>Measure how Metal workloads divide time between the CPU and GPU.</td>
-</tr>
-</table>
+### Stage 1 · Memory pressure
+
+Check how workload size affects the host before comparing accelerators.
+
+| Product | CLI / Crate | What it does |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/memory.png" width="56" height="56" alt=""><br>**memory**](https://raw.githubusercontent.com/materith/.github/main/profile/banners/memory.png) | `memory` | Measure memory traffic and swap pressure as workloads grow. |
+
+### Stage 2 · Accelerator studies
+
+Trace where predictions run and how the host shares work with the GPU.
+
+| Product | Research focus | What it does |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/npu.png" width="56" height="56" alt=""><br>**npu**](https://raw.githubusercontent.com/materith/.github/main/profile/banners/npu.png) | Apple Neural Engine | Check which predictions run on the Neural Engine and verify their outputs. |
+| [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/gpu.png" width="56" height="56" alt=""><br>**gpu**](https://raw.githubusercontent.com/materith/.github/main/profile/banners/gpu.png) | Metal | Study how Metal workloads divide time between the CPU and GPU. |
 
 </details>
 
