@@ -17,8 +17,8 @@ Watching how the ground shifts before anything else is asked of it.
 
 | Product | What it explores |
 |---|---|
-| <img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/memory.png" width="56" height="56" alt=""><br>**memory** | Where space quietly tightens as demand grows. |
-| <img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/cpu.png" width="56" height="56" alt=""><br>**cpu** | Uncovering where a core hesitates, recovers, and reveals its true pace. |
+| [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/memory.png" width="56" height="56" alt=""><br>**memory**](https://github.com/materith/memory) | Where space quietly tightens as demand grows. |
+| [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/cpu.png" width="56" height="56" alt=""><br>**cpu**](https://github.com/materith/cpu) | Uncovering where a core hesitates, recovers, and reveals its true pace. |
 
 ### Stage 2 · Deeper currents
 
@@ -26,8 +26,8 @@ Tracing where work actually settles once it leaves the obvious path.
 
 | Product | What it explores |
 |---|---|
-| <img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/npu.png" width="56" height="56" alt=""><br>**npu** | Seeing what truly takes the specialized path, and what only appears to. |
-| <img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/gpu.png" width="56" height="56" alt=""><br>**gpu** | Following how effort divides and reconverges across parallel ground. |
+| [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/npu.png" width="56" height="56" alt=""><br>**npu**](https://github.com/materith/npu) | Seeing what truly takes the specialized path, and what only appears to. |
+| [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/gpu.png" width="56" height="56" alt=""><br>**gpu**](https://github.com/materith/gpu) | Following how effort divides and reconverges across parallel ground. |
 
 </details>
 
