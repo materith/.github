@@ -18,6 +18,7 @@ Watching how the ground shifts before anything else is asked of it.
 | Product | What it explores |
 |---|---|
 | <img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/memory.png" width="56" height="56" alt=""><br>**memory** | Where space quietly tightens as demand grows. |
+| <img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/cpu.png" width="56" height="56" alt=""><br>**cpu** | Uncovering where a core hesitates, recovers, and reveals its true pace. |
 
 ### Stage 2 · Deeper currents
 
