@@ -29,6 +29,14 @@ Tracing where work actually settles once it leaves the obvious path.
 | [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/npu.png" width="56" height="56" alt=""><br>**npu**](https://github.com/materith/npu) | Seeing what truly takes the specialized path, and what only appears to. |
 | [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/gpu.png" width="56" height="56" alt=""><br>**gpu**](https://github.com/materith/gpu) | Following how effort divides and reconverges across parallel ground. |
 
+### Stage 3 · Living grain
+
+Turning what the machine revealed into quiet pacing beneath the surface.
+
+| Product | What it explores |
+|---|---|
+| [<img src="https://raw.githubusercontent.com/materith/.github/main/profile/avatars/submetal.png" width="56" height="56" alt=""><br>**submetal**](https://github.com/materith/submetal) | Keeping effort, heat, and stillness in balance when the ground is pushed to its edge. |
+
 </details>
 
 ---
